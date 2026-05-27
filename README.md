@@ -52,23 +52,11 @@ No external Python libraries are required.
 
 Create a virtual environment before running the project:
 
-```bash
-python -m venv venv
-```
-
 Activate it on Windows:
 
 ```bash
 venv\Scripts\activate
 ```
-
-Activate it on macOS or Linux:
-
-```bash
-source venv/bin/activate
-```
-
-The `venv/` folder is ignored by Git and should not be uploaded to GitHub.
 
 ## Environment Variables
 
@@ -80,24 +68,10 @@ If you need local environment variables, copy `.env.example` to `.env`:
 copy .env.example .env
 ```
 
-On macOS or Linux:
-
-```bash
-cp .env.example .env
-```
-
-The real `.env` file is ignored by Git to protect private values such as API keys, passwords, and local settings.
-
 ## How to Run
 
 1. Open a terminal in the project folder.
 2. Run the Python script:
-
-```bash
-python "Python Mini Task.py"
-```
-
-On some systems, you may need to use:
 
 ```bash
 python3 "Python Mini Task.py"
